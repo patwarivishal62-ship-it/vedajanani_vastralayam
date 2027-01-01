@@ -232,6 +232,7 @@
     "signature": {
       "type": "editorial-feature",
       "settings": {
+        "image": "shopify://shop_images/eka-festive-wedding.png",
         "image_position": "left",
         "image_ratio": "4 / 3",
         "show_woven_accent": true,
