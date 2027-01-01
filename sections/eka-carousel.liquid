@@ -1,0 +1,51 @@
+<section id="eka-{{ section.id }}" aria-label="EKĀ and Sankranthi" aria-roledescription="carousel" class="eka-show">
+<div class="eka-track" tabindex="0">
+{% for block in section.blocks %}
+{% assign d = block.settings.desktop %}{% assign m = block.settings.mobile | default: d %}
+<picture {{ block.shopify_attributes }}>
+<source media="(max-width:749px)" srcset="{{ m | image_url: width: 941 }}">
+<img alt="{{ d.alt | escape }}" src="{{ d | image_url: width: 1983 }}" width="1983" height="793" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+</picture>
+{% endfor %}
+</div>
+<div class="eka-nav">
+{% for block in section.blocks %}<button type="button" aria-label="Show banner {{ forloop.index }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"></button>{% endfor %}
+<button type="button" aria-label="Pause slideshow">Ⅱ</button>
+</div>
+</section>
+<style>
+.eka-show{position:relative;overflow:hidden}
+.eka-track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.eka-track::-webkit-scrollbar{display:none}
+.eka-track picture{display:block;flex:0 0 100%;scroll-snap-align:start}
+.eka-track img{width:100%;height:auto;aspect-ratio:1983/793;display:block;object-fit:cover}
+@media(max-width:749px){.eka-track img{aspect-ratio:941/1672}}
+.eka-nav{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(25,15,12,.6);border-radius:30px;display:flex;padding:0 5px}
+.eka-nav button{background:none;color:white;width:32px;height:36px;cursor:pointer;border:none;display:grid;place-items:center;padding:0;font:14px sans-serif}
+.eka-nav button[aria-pressed]::before{content:"";width:8px;height:8px;border:1px solid white;border-radius:50%}
+.eka-nav button[aria-pressed=true]::before{background:white}
+</style>
+<script>
+(()=>{
+const root=document.getElementById('eka-{{ section.id }}'), track=root.firstElementChild, dots=Array.from(root.querySelectorAll('button')), toggle=dots.pop();
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let timer;
+const current=()=>Math.round(track.scrollLeft/track.clientWidth);
+function go(i){track.scrollTo({left:i*track.clientWidth,behavior:reduced?'instant':'smooth'})}
+function play(on){
+clearInterval(timer);timer=null;
+toggle.textContent=on?'Ⅱ':'▶';
+toggle.setAttribute('aria-label',on?'Pause slideshow':'Play slideshow');
+if(on)timer=setInterval(()=>{if(!root.isConnected)return clearInterval(timer);if(!document.hidden)go((current()+1)%dots.length)},6000)
+}
+dots.forEach((b,i)=>b.onclick=()=>{play(false);go(i)});
+track.onscroll=()=>dots.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===current())));
+track.onpointerdown=track.onfocus=()=>play(false);
+toggle.onclick=()=>play(!timer);
+root.addEventListener('shopify:block:select',e=>{play(false);go(Array.from(track.children).indexOf(e.target))});
+play(!reduced && dots.length>1);
+})();
+</script>
+{% schema %}
+{"name":"EKĀ banners","max_blocks":4,"blocks":[{"type":"slide","name":"Banner","settings":[{"type":"image_picker","id":"desktop","label":"Desktop"},{"type":"image_picker","id":"mobile","label":"Mobile"}]}],"settings":[]}
+{% endschema %}

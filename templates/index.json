@@ -9,7 +9,9 @@
  */
 {
   "sections": {
+    "eka_banners": {"type":"eka-carousel","blocks":{"sisters":{"type":"slide","settings":{"desktop":"shopify://shop_images/eka-9daf4d9b.png","mobile":"shopify://shop_images/eka-e0602ee4.png"}},"cotton":{"type":"slide","settings":{"desktop":"shopify://shop_images/eka-1a9e4c91.png","mobile":"shopify://shop_images/eka-61ef05a6.png"}},"kite":{"type":"slide","settings":{"desktop":"shopify://shop_images/eka-dc2386da.png","mobile":"shopify://shop_images/eka-452fe14c.png"}},"silk":{"type":"slide","settings":{"desktop":"shopify://shop_images/eka-7f604ddd.png","mobile":"shopify://shop_images/eka-09b0d4b6.png"}}},"block_order":["sisters","cotton","kite","silk"],"settings":{}},
     "hero": {
+      "disabled": true,
       "type": "hero-editorial",
       "blocks": {
         "kicker": {
@@ -663,6 +665,7 @@
     }
   },
   "order": [
+    "eka_banners",
     "hero",
     "collections",
     "new",
