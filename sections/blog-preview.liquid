@@ -102,22 +102,24 @@
           </a>
         {% endfor %}
       {% else %}
-        {% for i in (1..section.settings.articles_limit) %}
+        {% if section.settings.card_0 != blank %}
           <article class="blog-card">
-            {% if section.settings.show_image %}
-              <div class="blog-card-media">
-                {{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-svg' }}
-              </div>
-            {% endif %}
-            <div class="blog-card-body">
-              <div class="blog-card-meta">Journal · Care &amp; Weave Notes</div>
-              <h3 class="blog-card-title">Saree Care, Draping &amp; Fabric Notes</h3>
-              {% if section.settings.show_excerpt %}
-                <p class="blog-card-excerpt">Publish stories under your 'Journal' blog in Shopify Admin to showcase them here.</p>
-              {% endif %}
-            </div>
+            <div class="blog-card-media">{{ section.settings.card_0 | image_url: width: 900 | image_tag: loading: 'lazy' }}</div>
+            <div class="blog-card-body"><h3 class="blog-card-title">Lotus Embroidery on Cotton</h3></div>
           </article>
-        {% endfor %}
+        {% endif %}
+        {% if section.settings.card_1 != blank %}
+          <article class="blog-card">
+            <div class="blog-card-media">{{ section.settings.card_1 | image_url: width: 900 | image_tag: loading: 'lazy' }}</div>
+            <div class="blog-card-body"><h3 class="blog-card-title">Storing Silk in Muslin</h3></div>
+          </article>
+        {% endif %}
+        {% if section.settings.card_2 != blank %}
+          <article class="blog-card">
+            <div class="blog-card-media">{{ section.settings.card_2 | image_url: width: 900 | image_tag: loading: 'lazy' }}</div>
+            <div class="blog-card-body"><h3 class="blog-card-title">Pairing Silver with Zari</h3></div>
+          </article>
+        {% endif %}
       {% endif %}
     </div>
 
@@ -134,6 +136,9 @@
 {
   "name": "Blog Preview",
   "settings": [
+{"type":"image_picker","id":"card_0","label":"Journal cover 1 when empty"},
+{"type":"image_picker","id":"card_1","label":"Journal cover 2 when empty"},
+{"type":"image_picker","id":"card_2","label":"Journal cover 3 when empty"},
     { "type": "blog", "id": "blog", "label": "Blog (defaults to 'journal')" },
     { "type": "checkbox", "id": "hide_when_empty", "label": "Hide section when blog has no articles", "default": false },
     { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The Journal" },

@@ -9,7 +9,46 @@
  */
 {
   "sections": {
-    "eka_banners": {"type":"eka-carousel","blocks":{"sisters":{"type":"slide","settings":{"desktop":"shopify://shop_images/eka-9daf4d9b.png","mobile":"shopify://shop_images/eka-e0602ee4.png"}},"cotton":{"type":"slide","settings":{"desktop":"shopify://shop_images/eka-1a9e4c91.png","mobile":"shopify://shop_images/eka-61ef05a6.png"}},"kite":{"type":"slide","settings":{"desktop":"shopify://shop_images/eka-dc2386da.png","mobile":"shopify://shop_images/eka-452fe14c.png"}},"silk":{"type":"slide","settings":{"desktop":"shopify://shop_images/eka-7f604ddd.png","mobile":"shopify://shop_images/eka-09b0d4b6.png"}}},"block_order":["sisters","cotton","kite","silk"],"settings":{}},
+    "eka_banners": {
+      "type": "eka-carousel",
+      "blocks": {
+        "sisters": {
+          "type": "slide",
+          "settings": {
+            "desktop": "shopify://shop_images/eka-9daf4d9b.png",
+            "mobile": "shopify://shop_images/eka-e0602ee4.png"
+          }
+        },
+        "cotton": {
+          "type": "slide",
+          "settings": {
+            "desktop": "shopify://shop_images/eka-1a9e4c91.png",
+            "mobile": "shopify://shop_images/eka-61ef05a6.png"
+          }
+        },
+        "kite": {
+          "type": "slide",
+          "settings": {
+            "desktop": "shopify://shop_images/eka-dc2386da.png",
+            "mobile": "shopify://shop_images/eka-452fe14c.png"
+          }
+        },
+        "silk": {
+          "type": "slide",
+          "settings": {
+            "desktop": "shopify://shop_images/eka-7f604ddd.png",
+            "mobile": "shopify://shop_images/eka-09b0d4b6.png"
+          }
+        }
+      },
+      "block_order": [
+        "sisters",
+        "cotton",
+        "kite",
+        "silk"
+      ],
+      "settings": {}
+    },
     "hero": {
       "disabled": true,
       "type": "hero-editorial",
@@ -119,7 +158,8 @@
             "url": "",
             "fallback_path": "/collections/cotton",
             "card_bg": "",
-            "text_color": ""
+            "text_color": "",
+            "image": "shopify://shop_images/eka-cotton.png"
           }
         },
         "silk": {
@@ -134,45 +174,14 @@
             "url": "",
             "fallback_path": "/collections/silk",
             "card_bg": "",
-            "text_color": ""
-          }
-        },
-        "chiffon": {
-          "type": "collection_card",
-          "settings": {
-            "collection": "",
-            "focal_point": "center center",
-            "overlay_opacity": 35,
-            "badge": "",
-            "title": "Chiffon",
-            "subtitle": "Printed, Embroidered, Bandhani & Floral",
-            "url": "",
-            "fallback_path": "/collections/chiffon",
-            "card_bg": "",
-            "text_color": ""
-          }
-        },
-        "georgette": {
-          "type": "collection_card",
-          "settings": {
-            "collection": "",
-            "focal_point": "center center",
-            "overlay_opacity": 35,
-            "badge": "",
-            "title": "Georgette",
-            "subtitle": "Satin, Printed, Bandhani & Plain",
-            "url": "",
-            "fallback_path": "/collections/georgette",
-            "card_bg": "",
-            "text_color": ""
+            "text_color": "",
+            "image": "shopify://shop_images/eka-silk.png"
           }
         }
       },
       "block_order": [
         "cotton",
-        "silk",
-        "chiffon",
-        "georgette"
+        "silk"
       ],
       "settings": {
         "eyebrow": "By Fabric",
@@ -184,7 +193,7 @@
         "collections": [],
         "card_style": "below",
         "image_ratio": "4 / 5",
-        "columns_desktop": 4,
+        "columns_desktop": 2,
         "columns_mobile": "2",
         "grid_gap": 24,
         "card_height_desktop": 280,
@@ -204,7 +213,7 @@
       "type": "featured-products",
       "settings": {
         "collection": "new-arrivals",
-        "hide_when_empty": false,
+        "hide_when_empty": true,
         "eyebrow": "Just Arrived",
         "heading": "New Arrivals",
         "subheading": "",
@@ -258,7 +267,7 @@
       "type": "editorial-video",
       "settings": {
         "video_url": "",
-        "video_alt": "Vedajanani Vastralayam Saree Drape Film",
+        "video_alt": "Lavender Kota saree with a flowing bird motif pallu",
         "autoplay_muted": false,
         "loop_video": true,
         "play_label": "Watch Film",
@@ -268,7 +277,7 @@
         "video_radius": 12,
         "eyebrow": "In Motion",
         "heading": "See the Fall & Drape Up Close",
-        "subheading": "<p>Experience the weave, lustre and effortless movement of our Cotton, Silk, Chiffon &amp; Georgette sarees in natural light.</p>",
+        "subheading": "<p>Explore the fall and movement of EKĀ cotton and silk sarees in natural light.</p>",
         "caption": "",
         "cta_label": "Explore Sarees",
         "cta_url": "",
@@ -281,7 +290,8 @@
         "poster_bg": "#1c382b",
         "heading_color": "#202521",
         "padding_top": 72,
-        "padding_bottom": 56
+        "padding_bottom": 56,
+        "cover_image": "shopify://shop_images/eka-drape.png"
       }
     },
     "occasion": {
@@ -297,7 +307,8 @@
             "url": "",
             "fallback_path": "/collections/daily-use",
             "card_bg": "",
-            "text_color": ""
+            "text_color": "",
+            "image": "shopify://shop_images/eka-everyday.png"
           }
         },
         "office": {
@@ -310,7 +321,8 @@
             "url": "",
             "fallback_path": "/collections/office",
             "card_bg": "",
-            "text_color": ""
+            "text_color": "",
+            "image": "shopify://shop_images/eka-office.png"
           }
         },
         "festive": {
@@ -323,7 +335,8 @@
             "url": "",
             "fallback_path": "/collections/festive",
             "card_bg": "",
-            "text_color": ""
+            "text_color": "",
+            "image": "shopify://shop_images/eka-festive.png"
           }
         },
         "wedding": {
@@ -336,7 +349,8 @@
             "url": "",
             "fallback_path": "/collections/wedding",
             "card_bg": "",
-            "text_color": ""
+            "text_color": "",
+            "image": "shopify://shop_images/eka-wedding.png"
           }
         }
       },
@@ -355,8 +369,8 @@
         "columns_desktop": 4,
         "columns_mobile": "2",
         "grid_gap": 24,
-        "card_height_desktop": 180,
-        "card_height_mobile": 140,
+        "card_height_desktop": 380,
+        "card_height_mobile": 220,
         "card_radius": 12,
         "title_size": 20,
         "card_align": "left",
@@ -449,7 +463,7 @@
           "type": "photo",
           "settings": {
             "product": "",
-            "alt_text": "",
+            "alt_text": "Red festive silk with a floral border",
             "focal_point": "center center",
             "overlay_opacity": 65,
             "caption": "Silk Occasion Drapes",
@@ -457,14 +471,15 @@
             "cta_label": "Shop the Look",
             "url": "/collections/silk",
             "bg_color": "#244737",
-            "text_color": "#faf2e3"
+            "text_color": "#faf2e3",
+            "image": "shopify://shop_images/eka-look-red.png"
           }
         },
         "look2": {
           "type": "photo",
           "settings": {
             "product": "",
-            "alt_text": "",
+            "alt_text": "Pink checked cotton by the window",
             "focal_point": "center center",
             "overlay_opacity": 65,
             "caption": "Everyday Cotton Weaves",
@@ -472,22 +487,24 @@
             "cta_label": "Shop the Look",
             "url": "/collections/cotton",
             "bg_color": "#244737",
-            "text_color": "#faf2e3"
+            "text_color": "#faf2e3",
+            "image": "shopify://shop_images/eka-look-cotton.png"
           }
         },
         "look3": {
           "type": "photo",
           "settings": {
             "product": "",
-            "alt_text": "",
-            "focal_point": "center center",
+            "alt_text": "Peach saree with a contrast blouse",
+            "focal_point": "top center",
             "overlay_opacity": 65,
-            "caption": "Chiffon & Georgette",
+            "caption": "Peach Drapes",
             "subcaption": "Light & Luminous",
             "cta_label": "Shop the Look",
-            "url": "/collections/chiffon",
+            "url": "/collections/all",
             "bg_color": "#244737",
-            "text_color": "#faf2e3"
+            "text_color": "#faf2e3",
+            "image": "shopify://shop_images/eka-look-peach.png"
           }
         }
       },
@@ -519,7 +536,7 @@
       "type": "featured-products",
       "settings": {
         "collection": "best-sellers",
-        "hide_when_empty": false,
+        "hide_when_empty": true,
         "eyebrow": "Most Loved",
         "heading": "Best Sellers",
         "subheading": "",
@@ -634,7 +651,10 @@
         "card_text": "#202521",
         "bg_color": "",
         "padding_top": 64,
-        "padding_bottom": 48
+        "padding_bottom": 48,
+        "card_0": "shopify://shop_images/eka-cotton-care.png",
+        "card_1": "shopify://shop_images/eka-silk-storage.png",
+        "card_2": "shopify://shop_images/eka-styling.png"
       }
     },
     "newsletter": {
