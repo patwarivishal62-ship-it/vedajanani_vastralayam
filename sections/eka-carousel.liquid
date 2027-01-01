@@ -71,17 +71,44 @@ play(!reduced && dots.length>1);
 .vv-price-sec .price-tier:has(.eka-arch){gap:8px!important;min-width:0;text-align:center}
 .vv-price-sec .price-tier-range{font-size:clamp(14px,3.85vw,19px)!important;line-height:1.22;min-height:2.44em;display:grid;place-items:center;text-wrap:balance}
 .vv-price-sec .price-tier .link-cta{font-size:12px!important;letter-spacing:0;gap:4px;margin-top:auto}
-.vv-lookbook-sec .lookbook-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:auto!important;grid-auto-rows:auto!important}
-.lookbook-grid .lookbook-card{grid-area:auto!important;aspect-ratio:3/5;height:auto!important;min-height:0!important}
-.vv-lookbook-sec .lookbook-grid .lookbook-card:not(:first-child){grid-column:1/-1!important;height:clamp(220px,68vw,360px)!important;aspect-ratio:auto!important;width:100%!important}
-.lookbook-grid .lookbook-card:first-child{grid-column:1/-1!important;aspect-ratio:1/1}
-.lookbook-grid .lookbook-card img{object-position:50% 0!important}
-.lookbook-card .lookbook-title{font-size:17px!important;line-height:1.1}
-.lookbook-card .lookbook-sub,.lookbook-card .lookbook-shop-link{font-size:12px!important}
 .testi-card,.blog-card-body{padding:16px!important}
 .newsletter-box{padding:24px 16px!important}
 .newsletter-controls{display:grid!important;grid-template-columns:minmax(0,1fr);gap:10px}
 .newsletter-controls>*{width:100%;min-width:0}
+}
+</style>
+{% endif %}
+{% if request.page_type == 'index' %}
+<style>
+@media(max-width:749px){
+.vv-lookbook-sec .lookbook-grid,.vv-blog-sec .vv-grid{gap:12px!important;align-items:stretch}
+.vv-lookbook-sec .lookbook-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;grid-template-rows:auto!important;grid-auto-rows:auto!important}
+.vv-lookbook-sec .lookbook-grid .lookbook-card{display:flex!important;flex-direction:column;grid-area:auto!important;aspect-ratio:auto!important;height:auto!important;min-height:0!important;min-width:0;background:#fffaf1;border-radius:12px;overflow:hidden}
+.vv-lookbook-sec .lookbook-grid .lookbook-card:first-child{grid-column:1/-1!important}
+.lookbook-grid .lookbook-card img{position:static!important;width:100%!important;height:clamp(145px,44vw,260px)!important;object-fit:cover;object-position:50% 15%}
+.lookbook-grid .lookbook-card:first-child img{height:clamp(190px,56vw,320px)!important;object-position:50% 4%}
+.lookbook-grid .lookbook-card-overlay{display:none}
+.lookbook-grid .lookbook-caption{position:static!important;transform:none!important;display:flex;flex-direction:column;align-items:flex-start;text-align:left;flex:1;gap:5px;background:none!important;color:#234836!important;padding:12px!important}
+.lookbook-grid .lookbook-caption>*{color:inherit!important;margin:0;line-height:1.2}
+.lookbook-grid .lookbook-title{font-size:18px!important}
+.lookbook-grid .lookbook-sub,.lookbook-grid .lookbook-shop-link{font-size:13px!important}
+.lookbook-grid .lookbook-shop-link{margin-top:auto;padding-top:5px}
+.vv-blog-sec .vv-grid{grid-template-columns:minmax(0,1fr)!important}
+.vv-blog-sec .blog-card{display:grid;grid-template-columns:36% minmax(0,1fr);align-items:center;border-radius:12px;overflow:hidden}
+.vv-blog-sec .blog-card-media{width:100%;height:100%;min-height:106px;aspect-ratio:auto!important;position:relative}
+.vv-blog-sec .blog-card-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vv-blog-sec .blog-card-body{padding:14px!important;text-align:left}
+.vv-blog-sec .blog-card-title{font-size:clamp(18px,4.8vw,23px)!important;line-height:1.2;margin:0;text-wrap:balance}
+}
+</style>
+{% endif %}
+{% if request.page_type == 'index' %}
+<style>
+@media(max-width:749px){
+.vv-lookbook-sec .lookbook-grid .lookbook-card .lookbook-caption{background:#234836!important;color:#fffaf1!important;opacity:1!important;visibility:visible!important;z-index:3;width:100%;box-sizing:border-box}
+.vv-lookbook-sec .lookbook-caption *{color:#fffaf1!important;opacity:1!important;visibility:visible!important;transform:none!important}
+.vv-lookbook-sec .lookbook-card:first-child img{object-position:center top!important;height:clamp(235px,70vw,390px)!important}
+.vv-lookbook-sec .lookbook-card:nth-child(2) img{object-position:92% center!important}
 }
 </style>
 {% endif %}
