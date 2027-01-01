@@ -112,3 +112,20 @@ play(!reduced && dots.length>1);
 }
 </style>
 {% endif %}
+{% if request.page_type == 'index' %}
+<style>
+@media(max-width:749px){
+.vv-fcol-sec .vv-tile-media,.vv-occ-sec .vv-tile--occasion{aspect-ratio:2/3!important;height:auto!important}
+.vv-occ-sec .vv-tile-media{height:100%!important;aspect-ratio:auto!important}
+.vv-occ-sec .vv-tile-media img,.vv-fcol-sec .vv-tile-media img{object-fit:cover!important;object-position:center top!important}
+.vv-video-sec .vv-video-frame:has(.vv-video-poster){aspect-ratio:3/2!important}
+.vv-video-sec .vv-video-poster img{object-position:center top!important}
+.vv-lookbook-sec .lookbook-grid .lookbook-card:first-child img{height:clamp(260px,80vw,440px)!important}
+.vv-lookbook-sec .lookbook-grid .lookbook-card:not(:first-child) img{height:clamp(170px,53vw,320px)!important}
+.vv-lookbook-sec .lookbook-grid .lookbook-card:nth-child(2) img{object-position:76% top!important}
+.vv-blog-sec .vv-grid .blog-card{grid-template-columns:40% minmax(0,1fr)}
+.vv-blog-sec .blog-card .blog-card-media{min-height:clamp(110px,31vw,178px)}
+.vv-blog-sec .blog-card:nth-child(3) img{object-position:35% 28%}
+}
+</style>
+{% endif %}
