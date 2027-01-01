@@ -387,43 +387,46 @@
         "affordable": {
           "type": "tier",
           "settings": {
-            "eyebrow": "Affordable",
-            "price_range": "₹500 – ₹1,499",
-            "subtitle": "Everyday cottons, chiffons & light prints",
-            "cta_label": "Shop Range",
+            "eyebrow": "",
+            "price_range": "Under ₹1,500",
+            "subtitle": "",
+            "cta_label": "Shop Now",
             "collection": "",
             "url": "",
-            "fallback_path": "/collections/affordable",
+            "fallback_path": "/collections/all?filter.v.price.lte=1499",
             "card_bg": "",
-            "text_color": ""
+            "text_color": "",
+            "image": "shopify://shop_images/eka-budget-36.png"
           }
         },
         "mid": {
           "type": "tier",
           "settings": {
-            "eyebrow": "Mid Range",
+            "eyebrow": "",
             "price_range": "₹1,500 – ₹2,999",
-            "subtitle": "Festive weaves, silk blends & zari borders",
-            "cta_label": "Shop Range",
+            "subtitle": "",
+            "cta_label": "Shop Now",
             "collection": "",
             "url": "",
-            "fallback_path": "/collections/mid-range",
+            "fallback_path": "/collections/all?filter.v.price.gte=1500&filter.v.price.lte=2999",
             "card_bg": "",
-            "text_color": ""
+            "text_color": "",
+            "image": "shopify://shop_images/eka-budget-89.png"
           }
         },
         "premium": {
           "type": "tier",
           "settings": {
-            "eyebrow": "Premium",
+            "eyebrow": "",
             "price_range": "₹3,000 & Above",
-            "subtitle": "Statement occasion & wedding drapes",
-            "cta_label": "Shop Range",
+            "subtitle": "",
+            "cta_label": "Shop Now",
             "collection": "",
             "url": "",
-            "fallback_path": "/collections/premium",
+            "fallback_path": "/collections/all?filter.v.price.gte=3000",
             "card_bg": "",
-            "text_color": ""
+            "text_color": "",
+            "image": "shopify://shop_images/eka-budget-7.png"
           }
         }
       },
@@ -433,15 +436,15 @@
         "premium"
       ],
       "settings": {
-        "eyebrow": "By Price",
-        "heading": "Shop by Price",
+        "eyebrow": "",
+        "heading": "Shop by Budget",
         "heading_align": "center",
         "heading_size": 36,
         "heading_color": "#202521",
         "columns_desktop": 3,
         "columns_mobile": "1",
         "grid_gap": 24,
-        "card_align": "left",
+        "card_align": "center",
         "card_pad_y": 32,
         "card_pad_x": 28,
         "card_radius": 12,
