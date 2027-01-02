@@ -1,0 +1,25 @@
+{%- comment -%}
+  Minimal numbered pagination: plain numbers, no boxed backgrounds.
+  Expects the paginate object to be passed in from inside a paginate tag.
+{%- endcomment -%}
+{%- if paginate.pages > 1 -%}
+  <nav class="pagination" aria-label="Pagination">
+    {%- if paginate.previous -%}
+      <a class="pagination__item pagination__arrow" href="{{ paginate.previous.url }}" rel="prev" aria-label="Previous page">&larr;</a>
+    {%- endif -%}
+
+    {%- for part in paginate.parts -%}
+      {%- if part.is_link -%}
+        <a class="pagination__item pagination__number" href="{{ part.url }}">{{ part.title }}</a>
+      {%- elsif part.title == paginate.current_page -%}
+        <span class="pagination__item pagination__number pagination__current" aria-current="page">{{ part.title }}</span>
+      {%- else -%}
+        <span class="pagination__item pagination__ellipsis" aria-hidden="true">{{ part.title }}</span>
+      {%- endif -%}
+    {%- endfor -%}
+
+    {%- if paginate.next -%}
+      <a class="pagination__item pagination__arrow" href="{{ paginate.next.url }}" rel="next" aria-label="Next page">&rarr;</a>
+    {%- endif -%}
+  </nav>
+{%- endif -%}
