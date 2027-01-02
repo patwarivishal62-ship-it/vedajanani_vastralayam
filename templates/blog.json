@@ -11,7 +11,23 @@
   "sections": {
     "main": {
       "type": "main-blog",
-      "settings": {}
+      "settings": {
+        "eyebrow": "Vedajanani Journal",
+        "header_align": "center",
+        "heading_size": 42,
+        "articles_per_page": 9,
+        "columns_desktop": 3,
+        "columns_mobile": "1",
+        "grid_gap": 24,
+        "show_image": true,
+        "image_ratio": "4 / 3",
+        "card_radius": 12,
+        "show_date": false,
+        "show_author": false,
+        "show_excerpt": true,
+        "padding_top": 48,
+        "padding_bottom": 64
+      }
     }
   },
   "order": [
