@@ -824,37 +824,49 @@ input::placeholder, textarea::placeholder {
   fill: rgba(32, 37, 33, 0.16);
 }
 
-/* Pagination */
+/* Pagination — simple numbers, no boxes or background */
 .pagination {
   display: flex;
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
   margin-top: 44px;
 }
 .pagination span, .pagination a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-width: 44px;
-  height: 44px;
-  padding: 0 12px;
-  border-radius: var(--btn-radius, 8px);
+  min-width: 36px;
+  height: 36px;
+  padding: 0 8px;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  border-radius: 0;
+  background: transparent;
   text-decoration: none;
   font-size: 14px;
-  border: 1px solid var(--border-color, #E3D8C5);
-  background: var(--surface, #FFFFFF);
-  transition: border-color 180ms ease, color 180ms ease;
+  letter-spacing: 0.02em;
+  color: var(--text-muted, #545A55);
+  transition: color 180ms ease, border-color 180ms ease;
 }
-.pagination .current {
-  background: var(--maroon, #244737);
-  color: #FFFFFF;
-  border-color: var(--maroon, #244737);
-}
-.pagination a:hover {
-  border-color: var(--maroon, #244737);
+.pagination a:hover,
+.pagination a:focus-visible {
   color: var(--maroon, #244737);
+  border-bottom-color: var(--border-color, #E3D8C5);
+}
+.pagination .current,
+.pagination .pagination__current {
+  color: var(--maroon, #244737);
+  font-weight: 600;
+  border-bottom-color: var(--maroon, #244737);
+}
+.pagination .pagination__arrow {
+  min-width: 30px;
+  font-size: 16px;
+}
+.pagination .pagination__ellipsis {
+  min-width: 24px;
 }
 
 /* Skip link */

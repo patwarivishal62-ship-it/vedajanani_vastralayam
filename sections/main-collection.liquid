@@ -222,11 +222,7 @@
               {% endfor %}
             </div>
 
-            {% if paginate.pages > 1 %}
-              <nav class="pagination" aria-label="Pagination">
-                {{ paginate | default_pagination }}
-              </nav>
-            {% endif %}
+            {% render 'pagination', paginate: paginate %}
           {% else %}
             <div class="empty-state-box">
               {% if active_filter_count > 0 %}

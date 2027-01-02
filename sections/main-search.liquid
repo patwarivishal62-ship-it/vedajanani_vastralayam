@@ -195,9 +195,7 @@
             {% endfor %}
           </div>
 
-          {% if paginate.pages > 1 %}
-            <nav class="pagination" aria-label="Pagination">{{ paginate | default_pagination }}</nav>
-          {% endif %}
+          {% render 'pagination', paginate: paginate %}
         {% else %}
           <div class="empty-state-box">
             <p>No sarees matched “{{ search.terms | escape }}”. Try searching by fabric or browse our core collections below.</p>

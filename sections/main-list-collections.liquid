@@ -47,9 +47,7 @@
         {% endfor %}
       </div>
 
-      {% if paginate.pages > 1 %}
-        <nav class="pagination" aria-label="Pagination">{{ paginate | default_pagination }}</nav>
-      {% endif %}
+      {% render 'pagination', paginate: paginate %}
     {% endpaginate %}
   </div>
 </section>
