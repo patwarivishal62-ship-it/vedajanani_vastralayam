@@ -50,7 +50,6 @@
       "settings": {}
     },
     "hero": {
-      "disabled": true,
       "type": "hero-editorial",
       "blocks": {
         "kicker": {
@@ -114,6 +113,7 @@
         "subheading",
         "buttons"
       ],
+      "disabled": true,
       "settings": {
         "banner_width": "full",
         "height_mode": "ratio",
@@ -150,6 +150,7 @@
           "type": "collection_card",
           "settings": {
             "collection": "",
+            "image": "shopify://shop_images/eka-cotton.png",
             "focal_point": "center center",
             "overlay_opacity": 35,
             "badge": "",
@@ -158,14 +159,14 @@
             "url": "",
             "fallback_path": "/collections/cotton",
             "card_bg": "",
-            "text_color": "",
-            "image": "shopify://shop_images/eka-cotton.png"
+            "text_color": ""
           }
         },
         "silk": {
           "type": "collection_card",
           "settings": {
             "collection": "",
+            "image": "shopify://shop_images/eka-silk.png",
             "focal_point": "center center",
             "overlay_opacity": 35,
             "badge": "",
@@ -174,8 +175,7 @@
             "url": "",
             "fallback_path": "/collections/silk",
             "card_bg": "",
-            "text_color": "",
-            "image": "shopify://shop_images/eka-silk.png"
+            "text_color": ""
           }
         }
       },
@@ -267,6 +267,7 @@
       "type": "editorial-video",
       "settings": {
         "video_url": "",
+        "cover_image": "shopify://shop_images/eka-drape.png",
         "video_alt": "Lavender Kota saree with a flowing bird motif pallu",
         "autoplay_muted": false,
         "loop_video": true,
@@ -290,8 +291,7 @@
         "poster_bg": "#1c382b",
         "heading_color": "#202521",
         "padding_top": 72,
-        "padding_bottom": 56,
-        "cover_image": "shopify://shop_images/eka-drape.png"
+        "padding_bottom": 56
       }
     },
     "occasion": {
@@ -301,56 +301,56 @@
           "type": "occasion",
           "settings": {
             "collection": "",
+            "image": "shopify://shop_images/eka-everyday.png",
             "overlay_opacity": 40,
             "title": "Everyday",
             "subtitle": "Breathable cottons & light prints",
             "url": "",
             "fallback_path": "/collections/daily-use",
             "card_bg": "",
-            "text_color": "",
-            "image": "shopify://shop_images/eka-everyday.png"
+            "text_color": ""
           }
         },
         "office": {
           "type": "occasion",
           "settings": {
             "collection": "",
+            "image": "shopify://shop_images/eka-office.png",
             "overlay_opacity": 40,
             "title": "Office",
             "subtitle": "Crisp drapes for workdays",
             "url": "",
             "fallback_path": "/collections/office",
             "card_bg": "",
-            "text_color": "",
-            "image": "shopify://shop_images/eka-office.png"
+            "text_color": ""
           }
         },
         "festive": {
           "type": "occasion",
           "settings": {
             "collection": "",
+            "image": "shopify://shop_images/eka-festive.png",
             "overlay_opacity": 40,
             "title": "Festive",
             "subtitle": "Zari borders & celebratory tones",
             "url": "",
             "fallback_path": "/collections/festive",
             "card_bg": "",
-            "text_color": "",
-            "image": "shopify://shop_images/eka-festive.png"
+            "text_color": ""
           }
         },
         "wedding": {
           "type": "occasion",
           "settings": {
             "collection": "",
+            "image": "shopify://shop_images/eka-wedding.png",
             "overlay_opacity": 40,
             "title": "Wedding",
             "subtitle": "Brides, family & ceremony guests",
             "url": "",
             "fallback_path": "/collections/wedding",
             "card_bg": "",
-            "text_color": "",
-            "image": "shopify://shop_images/eka-wedding.png"
+            "text_color": ""
           }
         }
       },
@@ -387,6 +387,7 @@
         "affordable": {
           "type": "tier",
           "settings": {
+            "image": "shopify://shop_images/eka-budget-36.png",
             "eyebrow": "",
             "price_range": "Under ₹1,500",
             "subtitle": "",
@@ -395,13 +396,13 @@
             "url": "",
             "fallback_path": "/collections/all?filter.v.price.lte=1499",
             "card_bg": "",
-            "text_color": "",
-            "image": "shopify://shop_images/eka-budget-36.png"
+            "text_color": ""
           }
         },
         "mid": {
           "type": "tier",
           "settings": {
+            "image": "shopify://shop_images/eka-budget-89.png",
             "eyebrow": "",
             "price_range": "₹1,500 – ₹2,999",
             "subtitle": "",
@@ -410,13 +411,13 @@
             "url": "",
             "fallback_path": "/collections/all?filter.v.price.gte=1500&filter.v.price.lte=2999",
             "card_bg": "",
-            "text_color": "",
-            "image": "shopify://shop_images/eka-budget-89.png"
+            "text_color": ""
           }
         },
         "premium": {
           "type": "tier",
           "settings": {
+            "image": "shopify://shop_images/eka-budget-7.png",
             "eyebrow": "",
             "price_range": "₹3,000 & Above",
             "subtitle": "",
@@ -425,8 +426,7 @@
             "url": "",
             "fallback_path": "/collections/all?filter.v.price.gte=3000",
             "card_bg": "",
-            "text_color": "",
-            "image": "shopify://shop_images/eka-budget-7.png"
+            "text_color": ""
           }
         }
       },
@@ -466,6 +466,7 @@
           "type": "photo",
           "settings": {
             "product": "",
+            "image": "shopify://shop_images/eka-look-red.png",
             "alt_text": "Red festive silk with a floral border",
             "focal_point": "center center",
             "overlay_opacity": 65,
@@ -474,14 +475,14 @@
             "cta_label": "Shop the Look",
             "url": "/collections/silk",
             "bg_color": "#244737",
-            "text_color": "#faf2e3",
-            "image": "shopify://shop_images/eka-look-red.png"
+            "text_color": "#faf2e3"
           }
         },
         "look2": {
           "type": "photo",
           "settings": {
             "product": "",
+            "image": "shopify://shop_images/eka-look-cotton.png",
             "alt_text": "Pink checked cotton by the window",
             "focal_point": "center center",
             "overlay_opacity": 65,
@@ -490,14 +491,14 @@
             "cta_label": "Shop the Look",
             "url": "/collections/cotton",
             "bg_color": "#244737",
-            "text_color": "#faf2e3",
-            "image": "shopify://shop_images/eka-look-cotton.png"
+            "text_color": "#faf2e3"
           }
         },
         "look3": {
           "type": "photo",
           "settings": {
             "product": "",
+            "image": "shopify://shop_images/eka-look-peach.png",
             "alt_text": "Peach saree with a contrast blouse",
             "focal_point": "top center",
             "overlay_opacity": 65,
@@ -506,8 +507,7 @@
             "cta_label": "Shop the Look",
             "url": "/collections/all",
             "bg_color": "#244737",
-            "text_color": "#faf2e3",
-            "image": "shopify://shop_images/eka-look-peach.png"
+            "text_color": "#faf2e3"
           }
         }
       },
@@ -627,7 +627,10 @@
     "blog": {
       "type": "blog-preview",
       "settings": {
-        "blog": "",
+        "card_0": "shopify://shop_images/eka-cotton-care.png",
+        "card_1": "shopify://shop_images/eka-silk-storage.png",
+        "card_2": "shopify://shop_images/eka-styling.png",
+        "blog": "news",
         "hide_when_empty": false,
         "eyebrow": "The Journal",
         "heading": "Stories & Care Notes",
@@ -654,10 +657,7 @@
         "card_text": "#202521",
         "bg_color": "",
         "padding_top": 64,
-        "padding_bottom": 48,
-        "card_0": "shopify://shop_images/eka-cotton-care.png",
-        "card_1": "shopify://shop_images/eka-silk-storage.png",
-        "card_2": "shopify://shop_images/eka-styling.png"
+        "padding_bottom": 48
       }
     },
     "newsletter": {
